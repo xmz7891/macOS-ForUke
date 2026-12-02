@@ -5,7 +5,7 @@ schema_version = 2
 name = "uke"
 soc = "SM7675"
 soc_source = "sm7675"
-os_profile = "macos-27.3-uke"    # thin macOS 27.3 profile: upstream 26C5035r identity + its 53-patch
+os_profile = "macos-26.5.2-25F84"    # thin macOS 27.3 profile: upstream 26C5035r identity + its 53-patch
                                   # xnu-12377 series, none of the sheng board's [adt]/[root]/[userdata]
 description = "Xiaomi Pad 7"
 kit = "uke"                      # the package/ of this repository appears as kits/uke in the build tree
@@ -80,13 +80,13 @@ include = [
 #   unixnu ipsw fetch -D . KernelCache DeviceTree
 # and check that Cryptex1,AppTrustCache exists in the 27.3 manifest (it does not exist in 25F84's
 # component list as far as this repository can tell), because a missing component fails the same call.
-url = "https://updates.cdn-apple.com/2026FallSeed/53df7654-4865-4259-8dae-30177b76f104/UniversalMac_27.3_26C5035r_Restore.ipsw"
-product = "Mac17,11"
-version = "27.3"
-build = "26C5035r"
-device_class = "k114cap"
-chip_id = 24656                      # 0x6050 — the identity upstream's 27.3 profile names for Mac17,11
-board_id = 4
+url = "https://updates.cdn-apple.com/2026SpringFCS/fullrestores/140-24263/B95838F0-6815-4F0B-A039-156526C081AD/UniversalMac_26.5.2_25F84_Restore.ipsw"
+product = "Mac17,2"
+version = "26.5.2"
+build = "25F84"
+device_class = "j704ap"
+chip_id = 33090                      # 0x6050 — the identity upstream's 27.3 profile names for Mac17,11
+board_id = 34
 
 [ipsw.sha256]
 # Empty on purpose: the two 044-*.dmg pins that were here belong to the iPadOS image and name members
@@ -315,7 +315,7 @@ kernel = "build/xnu/ios-obj/DEVELOPMENT_ARM64_BCM2837/mach.development.bcm2837.u
 # measured against), and f18b4df8… before that was kernelcache.release.ipad7 — the iPadOS 17.7.11 image
 # the board was ported against; scripts/inspect-target-prelink.py still asserts it for that cache.
 # Inherited pins are silent with the wrong IPSW and only fail here, at fetch time.
-kernelcache_sha256 = "d1003b5143ffd88439b4d45b6017f587171cfe6855660bed05370a2ea5db9fe9"
+kernelcache_sha256 = "697e01d6f9173f88ced3b00c7d711f5fdf37a1222e2baa50a8950f67a4ed11d5"
 slide = "-0x1000000"
 # Unchanged from the 25F84 round, and unverified for this collection: upstream's 27.3 profile declares no
 # slide at all (it describes mac17j as a fileset that stays at its linked addresses, "there is no slide"),
