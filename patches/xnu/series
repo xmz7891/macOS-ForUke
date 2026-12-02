@@ -3,7 +3,6 @@
 # xnu-10063. On xnu-12377 its board_config.h hunk is already satisfied (BCM2837 carries
 # MAX_CPUS 8 / MAX_CPU_CLUSTERS 2); only the MPIDR core-numbering fix is still needed, so that
 # one hunk lives here instead of in the soc layer.
-native-smp-secondary-bcm2837.patch
 offline-owner-root-auth-bypass.patch
 zzzz-offline-owner-systemos-bringup.patch
 zzzzz-video-console-physical-fb.patch
@@ -139,7 +138,6 @@ uke-gic-timer.patch
 # right for an error raised by a block this port has no driver for and wrong for one the kernel asked
 # for; N caps how many are tolerated so a storm cannot hide the machine behind a console that never
 # stops scrolling. Inert without the boot argument.
-uke-serror-detail.patch
 
 # From the gate probe on, the sampler reports samples/last_pc/cpus and arms the stall detector. ArmCpu's own
 # flags cannot be printed from the kernel: ArmCpu is a kext the emitter links after the kernel, so its symbols
