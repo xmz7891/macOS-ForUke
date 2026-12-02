@@ -139,7 +139,6 @@ uke-gic-timer.patch
 # right for an error raised by a block this port has no driver for and wrong for one the kernel asked
 # for; N caps how many are tolerated so a storm cannot hide the machine behind a console that never
 # stops scrolling. Inert without the boot argument.
-uke-serror-detail.patch
 
 # From the gate probe on, the sampler reports samples/last_pc/cpus and arms the stall detector. ArmCpu's own
 # flags cannot be printed from the kernel: ArmCpu is a kext the emitter links after the kernel, so its symbols
