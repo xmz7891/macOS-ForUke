@@ -69,8 +69,8 @@ env:
   # One source of truth for the run's parameters. workflow_dispatch supplies them; a push to a ci-*
   # branch has no inputs, so these fall back to the round's defaults. Steps read env.*, never inputs.*.
   UKE_DEFCONFIG: ${{ inputs.defconfig || 'uke-macos_defconfig' }}
-  UKE_CORE_REPO: ${{ inputs.core_repository || 'TongHuaQWQ/UniXNU' }}
-  UKE_CORE_REF: ${{ inputs.core_ref || 'macos' }}
+  UKE_CORE_REPO: ${{ inputs.core_repository || 'xmz7891/UniXNU' }}
+  UKE_CORE_REF: ${{ inputs.core_ref || 'macos15-skip' }}
   UKE_SKIP_PRELINK: ${{ inputs.skip_prelink || 'false' }}
   HOMEBREW_NO_AUTO_UPDATE: 1
   HOMEBREW_NO_INSTALL_CLEANUP: 1
