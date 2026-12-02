@@ -315,7 +315,7 @@ kernel = "build/xnu/ios-obj/DEVELOPMENT_ARM64_BCM2837/mach.development.bcm2837.u
 # measured against), and f18b4df8… before that was kernelcache.release.ipad7 — the iPadOS 17.7.11 image
 # the board was ported against; scripts/inspect-target-prelink.py still asserts it for that cache.
 # Inherited pins are silent with the wrong IPSW and only fail here, at fetch time.
-kernelcache_sha256 = "e530b55010723355f5061cad10e2c90c8d5150281c75def4678243bf26ccbd8c"
+kernelcache_sha256 = "8211c77d9a165730b8f40b4f67092c4a8e4e47a283f3db9ddbcaf60e40c30e63"
 slide = "-0x1000000"
 # Unchanged from the 25F84 round, and unverified for this collection: upstream's 27.3 profile declares no
 # slide at all (it describes mac17j as a fileset that stays at its linked addresses, "there is no slide"),
